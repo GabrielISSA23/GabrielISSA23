@@ -13,7 +13,7 @@
 | Project | Description | Technologies |
 |---|---|---|
 | **[Web site for Telco churn prediction](https://github.com/jay-teaching/dsmt-2026-take-home-group-1)** | Built a public Streamlit app to interact with a churn prediction model, with automated code testing and Continuous Integration methods | Python, StreamLit, FastAPI, CI|
-| **[Location Profitability Modeling](URL_TO_REPOSITORY)** | In collaboration with Helean Start-up, built a data pipeline aggregating demographic and business data from several APIs to estimate commercial location profitability. | Python, APIs, Data Engineering |
+| **[Location Profitability Modeling](URL_TO_REPOSITORY)** | In collaboration with Helean Start-up, built a data pipeline aggregating endogenous data from several APIs to estimate commercial location profitability. | Python, APIs, Data Engineering |
 | **[Spotify Music Genre Prediction](https://github.com/GabrielISSA23/Portfolio_Gabriel_ISSA/tree/main/Project%201%20-%20Music%20Classifier%20using%20DL%20in%20Python)** | Built a neural network predicting music genres using music characteristics | Python, TensorFlow, Spotify API |
 | **[Genetic Algorithm Game Agent](URL_TO_REPOSITORY)** | Trained an AI agent using genetic algorithms to play Flappy Bird | Python, Genetic Algorithms |
 | **[Ultimate Tic Tac Toe Bot (in C)](https://github.com/GabrielISSA23/Portfolio_Gabriel_ISSA/tree/main/Other%20Projects)** | Created a minimax algorithm in C capable of playing Ultimate Tic-Tac-Toe. | C, Minimax Algorithm |
