@@ -17,6 +17,7 @@
 | **[Spotify Music Genre Prediction](https://github.com/GabrielISSA23/Portfolio_Gabriel_ISSA/tree/main/Project%201%20-%20Music%20Classifier%20using%20DL%20in%20Python)** | Built a neural network predicting music genres using music characteristics | Python, TensorFlow, Spotify API |
 | **[Genetic Algorithm Game Agent](URL_TO_REPOSITORY)** | Trained an AI agent using genetic algorithms to play Flappy Bird | Python, Genetic Algorithms |
 | **[Ultimate Tic Tac Toe Bot (in C)](https://github.com/GabrielISSA23/Portfolio_Gabriel_ISSA/tree/main/Other%20Projects)** | Created a minimax algorithm in C capable of playing Ultimate Tic-Tac-Toe. | C, Minimax Algorithm |
+| **[Credit Risk prediction in R](https://github.com/GabrielISSA23/Portfolio_Gabriel_ISSA/tree/main/Project%203%20-%20Credit%20Risk%20Using%20R%20and%20Regression)** | Compared the results of LPM, Logit and Probit regression models to estimate the credit default risk of 10 potential clients | R, Logistic Regression |
 ---
 
 ## 💼 Professional Experience
