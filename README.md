@@ -35,8 +35,7 @@
 |---|---|---|
 | MSc in Artificial Intelligence & Analytics (Exchange) | ESMT Berlin, Germany | Sep 2026 – Mar 2027 |
 | Master's in General Engineering | Centrale Lille, France | 2022 – 2027 |
-| Master's in Business Management | EDHEC Business School, France | 2022 – 2027 |
-| Preparatory Classes | Lycée Jules Michelet, France | 2020 – 2022 |
+| Master's in Business Analytics | EDHEC Business School, France | 2022 – 2027 |
 
 ---
 
