@@ -9,19 +9,19 @@
 
 ## 🚀 Featured Projects
 
+
 | Project | Description | Technologies |
 |---|---|---|
-| **Data Scientist: Modern Tools** | Group project applying modern data science tools and workflows. | Python, SQL, Git |
-| **Spotify Music Genre Prediction** | Built a neural network predicting music genres using Spotify API audio features. | Python, TensorFlow, Machine Learning |
-| **Financial Market Stress Detection** | Developed an NLP model estimating financial market stress based on Twitter data. | Python, NLP, Machine Learning |
-| **Genetic Algorithm Game Agent** | Trained an AI agent using genetic algorithms to play video games. | Python, Genetic Algorithms |
-| **Location Profitability Modeling** | Built a data pipeline aggregating demographic and business data from 10 APIs to estimate commercial location profitability. | Python, APIs, Data Engineering |
-
+| **[Web site for Telco churn prediction](https://github.com/jay-teaching/dsmt-2026-take-home-group-1)** | Created a public website to access a churn prediction model with Streamlit, with CI and code test | Python, SQL, Git |
+| **[Spotify Music Genre Prediction](URL_TO_REPOSITORY)** | Built a neural network predicting music genres using Spotify API audio features. | Python, TensorFlow, Spotify API |
+| **[Genetic Algorithm Game Agent](URL_TO_REPOSITORY)** | Trained an AI agent using genetic algorithms to play Flappy Bird | Python, Genetic Algorithms |
+| **[Location Profitability Modeling](URL_TO_REPOSITORY)** | Built a data pipeline aggregating demographic and business data from several APIs to estimate commercial location profitability. | Python, APIs, Data Engineering |
+| **[Ultimate Tic Tac Toe Bot (in C)](https://github.com/GabrielISSA23/Portfolio_Gabriel_ISSA/tree/main/Other%20Projects)** | Created a minimax algorithm in C capable of playing Ultimate Tic-Tac-Toe. | C, Minimax Algorithm |
 ---
 
 ## 💼 Professional Experience
 
-| Position | Company | Main Projects & Responsibilities | Period |
+| Position | Company | Period |
 |---|---|---|
 | **Analytics Engineer** | Dassault Systèmes | Jan 2026 – Jul 2026 |
 | **Data Analyst** | NielsenIQ | Jul 2025 – Dec 2025 |
